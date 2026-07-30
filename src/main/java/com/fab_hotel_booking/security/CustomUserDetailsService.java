@@ -1,6 +1,8 @@
 package com.fab_hotel_booking.security;
 
 
+import com.fab_hotel_booking.entity.User;
+import com.fab_hotel_booking.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

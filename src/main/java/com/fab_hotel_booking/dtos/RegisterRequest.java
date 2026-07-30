@@ -7,9 +7,12 @@ import lombok.Setter;
 @Setter
 public class RegisterRequest {
 
+    private String name;
     private String firstName;
     private String lastName;
     private String email;
     private String password;
+    private String role;
+    private String phoneNumber;
 
 }

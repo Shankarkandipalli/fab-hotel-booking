@@ -24,9 +24,9 @@ public class User {
     private Long id;
     @Column(unique = true,nullable = false)
     private String name;
-    @Column(nullable = false, unique = true)
+    @Column(nullable = false)
     private String firstName;
-    @Column(nullable = false, unique = true)
+    @Column(nullable = false)
     private String lastName;
     @Column(nullable = false)
     private String email;
@@ -36,7 +36,7 @@ public class User {
     private String password;
     @Enumerated(EnumType.STRING)
     private Role role;
-    @Column(nullable = false)
+    @Column(nullable = false,unique = true)
     private String phoneNumber;
     @Column(nullable = false)
     private final LocalDateTime createdAt = LocalDateTime.now();
