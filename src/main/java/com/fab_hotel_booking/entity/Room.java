@@ -33,7 +33,7 @@ public class Room {
     private String roomNumber;
     private String roomPhotoUrl;
     private final LocalDateTime createdDate = LocalDateTime.now();
-    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER, orphanRemoval = true,mappedBy = "booking")
+    @OneToMany(cascade = CascadeType.ALL,mappedBy = "room")
     private List<Booking> bookings = new ArrayList<>();
 
 

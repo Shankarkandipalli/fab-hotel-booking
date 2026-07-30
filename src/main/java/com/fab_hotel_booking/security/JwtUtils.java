@@ -1,6 +1,7 @@
 package com.fab_hotel_booking.security;
 
-import com.shankar.Ecommerce.entites.User;
+
+import com.fab_hotel_booking.entity.User;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import jakarta.annotation.PostConstruct;
