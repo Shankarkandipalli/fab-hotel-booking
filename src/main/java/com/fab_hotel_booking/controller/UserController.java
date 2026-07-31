@@ -32,7 +32,7 @@ public class UserController {
     }
 
     @GetMapping("/all")
-    @PreAuthorize("hasRole('ADMIN')")
+   // @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<ApiResponse<List<UserDTO>>> getAllUsersData() {
         ApiResponse<List<UserDTO>> response = userService.getAllUsers();
         return ResponseEntity.ok(response);
