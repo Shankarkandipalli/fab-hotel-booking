@@ -21,15 +21,13 @@ import java.util.List;
 public class RoomDTO {
 
     private Long id;
-    private RoomType type;
+    private RoomType roomType;
     private BigDecimal roomPrice;
     private String roomDescription;
     private String roomNumber;
     private String roomPhotoUrl;
     private LocalDateTime createdDate;
     private List<Booking> bookings;
-
-
 
 
 }

@@ -22,9 +22,8 @@ public class Room {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-
     @Enumerated(EnumType.STRING)
-    private RoomType type;
+    private RoomType roomType;
     @NotNull(message = "Room price is required")
     private BigDecimal roomPrice;
     @NotBlank(message = "Room description is required")
