@@ -27,7 +27,5 @@ public class RoomDTO {
     private String roomNumber;
     private String roomPhotoUrl;
     private LocalDateTime createdDate;
-    private List<Booking> bookings;
-
 
 }

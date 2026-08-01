@@ -32,7 +32,7 @@ public class BookingDTO {
     private int totalNumOfRooms;
     private String bookingConfirmationCode;
     private BookingStatus status;
-    private LocalDateTime createdAt ;
+    private LocalDateTime createdAt;
     private UserDTO user;
     private RoomDTO room;
 
