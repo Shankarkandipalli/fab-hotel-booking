@@ -7,6 +7,7 @@ import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
+import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
@@ -32,15 +33,20 @@ public class Booking {
     private int numOfAdults;
     @Min(value = 0, message = "Number of children must not be less that 0")
     private int numOfChildren;
+    @Column(nullable = false)
+    private BigDecimal totalPrice;
+    private LocalDateTime expiresAt;
     private int totalNumOfGuests;
     private int totalNumOfRooms;
     private String bookingConfirmationCode;
     @Enumerated(EnumType.STRING)
     private BookingStatus status;
     private final LocalDateTime createdAt = LocalDateTime.now();
-    @ManyToOne(fetch = FetchType.LAZY, cascade = CascadeType.ALL, optional = false)
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name="user_id",nullable = false)
     private User user;
-    @ManyToOne(fetch = FetchType.LAZY, cascade = CascadeType.ALL, optional = false)
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "room_id",nullable = false)
     private Room room;
 
 

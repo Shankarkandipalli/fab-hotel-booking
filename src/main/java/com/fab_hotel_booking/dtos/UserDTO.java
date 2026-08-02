@@ -23,11 +23,11 @@ public class UserDTO {
     private String firstName;
     private String lastName;
     private String email;
-    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
-    private String password;
     private String role;
     private String phoneNumber;
     private LocalDateTime createdAt;
-    private List<BookingDTO> bookings;
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
+    private String password;
+    private AddressDTO address;
 
 }

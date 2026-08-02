@@ -41,7 +41,12 @@ public class User {
     @Column(nullable = false)
     private final LocalDateTime createdAt = LocalDateTime.now();
 
+    @OneToOne(mappedBy = "user", fetch = FetchType.EAGER, cascade = CascadeType.ALL, orphanRemoval = true)
+    private Address address;
+
     @OneToMany(cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.EAGER, mappedBy = "user")
     private List<Booking> bookings = new ArrayList<>();
+
+
 
 }
