@@ -1,4 +1,4 @@
-package com.fab_hotel_booking.service;
+package com.fab_hotel_booking.service.impl;
 
 import com.fab_hotel_booking.dtos.ApiResponse;
 import com.fab_hotel_booking.dtos.BookingDTO;
@@ -10,6 +10,7 @@ import com.fab_hotel_booking.exception.NotFoundException;
 import com.fab_hotel_booking.repository.BookingRepository;
 import com.fab_hotel_booking.repository.RoomRepository;
 import com.fab_hotel_booking.repository.UserRepository;
+import com.fab_hotel_booking.service.BookingService;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

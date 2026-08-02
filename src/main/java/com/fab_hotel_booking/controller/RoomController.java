@@ -4,6 +4,7 @@ import com.fab_hotel_booking.dtos.ApiResponse;
 import com.fab_hotel_booking.dtos.RoomDTO;
 import com.fab_hotel_booking.enums.RoomType;
 import com.fab_hotel_booking.service.RoomService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.HttpStatus;
@@ -18,6 +19,11 @@ import java.util.List;
 @RequiredArgsConstructor
 @RestController
 @RequestMapping("/api/rooms")
+
+@Tag(
+        name = "Room APIs",
+        description = "APIs for managing hotel rooms"
+)
 public class RoomController {
 
     private final RoomService roomService;

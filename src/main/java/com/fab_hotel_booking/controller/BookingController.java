@@ -3,6 +3,7 @@ package com.fab_hotel_booking.controller;
 import com.fab_hotel_booking.dtos.ApiResponse;
 import com.fab_hotel_booking.dtos.BookingDTO;
 import com.fab_hotel_booking.service.BookingService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,6 +13,10 @@ import java.util.List;
 @RequiredArgsConstructor
 @RestController
 @RequestMapping("/api/booking")
+@Tag(
+        name = "Booking APIs",
+        description = "APIs for creating and managing hotel bookings"
+)
 public class BookingController {
 
     private final BookingService bookingService;
